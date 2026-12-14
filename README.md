@@ -1,48 +1,32 @@
-# 🛂 Passport to PDF Maker — Easy CV BD | পাসপোর্ট টু PDF অনলাইন
+# পাসপোর্ট PDF করুন A4 সাইজে — Passport to PDF Converter Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+ভিসা, বিদেশে চাকরি বা বিশ্ববিদ্যালয় ভর্তির আবেদনে **পাসপোর্টের বায়ো পেজের PDF** লাগে প্রায় সব জায়গায়। Easy CV BD-এর **Passport to PDF** টুলে বায়ো পেজের ছবি তুলে ৪টি কোণা মেলালেই বাঁকা ছবি সোজা হয়ে স্ট্যান্ডার্ড **Portrait A4** সাইজের PDF তৈরি হয় — মোবাইল থেকেই।
 
-**Convert passport scan/photo to PDF** with the Easy CV BD tool for Bangladesh visa, job and travel applications. Use only your own passport and keep it private.
+👉 **[পাসপোর্ট PDF তৈরি করুন](https://easycvbd.com/tools/passport-to-pdf.php)**
 
-**Easy CV BD টুল দিয়ে পাসপোর্ট স্ক্যান/ছবি PDF-এ রূপান্তর করুন** বাংলাদেশের ভিসা, চাকরি ও ভ্রমণ আবেদনের জন্য। শুধু নিজের পাসপোর্ট ব্যবহার করুন ও গোপন রাখুন।
+## টুলটিতে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **বায়ো পেজ upload বা ক্যামেরায় তোলা** — গ্যালারি থেকে ছবি বাছুন অথবা সরাসরি ক্যামেরা দিয়ে তুলুন
+- **৪-পয়েন্ট কোণা সিলেক্ট** — পেজের চার কোণা মেলালে বাঁকাভাবে তোলা ছবি সোজা (skew-correct) হয়ে যায়
+- **A4 live preview** — স্ট্যান্ডার্ড A4 পেজে পাসপোর্ট কেমন দেখাবে তা আগেই দেখা যায়
+- **তিন ফরম্যাটে download** — A4 PDF, HD JPG ও PNG; সরাসরি share-ও করা যায়
 
-## 🔗 Links / লিংক
+## কীভাবে ব্যবহার করবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/passport-to-pdf.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+1. পাসপোর্টের বায়ো পেজের ছবি upload করুন বা ক্যামেরা দিয়ে তুলুন।
+2. ৪টি কোণার পয়েন্ট পেজের কোণায় মিলিয়ে Done করুন।
+3. A4 preview যাচাই করে PDF, JPG বা PNG download/share করুন।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+শুধু নিজের পাসপোর্ট ব্যবহার করুন এবং ফাইলটি যত্নে রাখুন।
 
-| English | বাংলা |
-|---|---|
-| Passport scan to PDF | পাসপোর্ট স্ক্যান থেকে PDF |
-| Visa, job & travel applications | ভিসা, চাকরি ও ভ্রমণ আবেদন |
-| Download-ready PDF | ডাউনলোড-রেডি PDF |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+## সাধারণ প্রশ্ন
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+**ভিসা আবেদনে এই PDF চলবে?**
+A4 সাইজে পরিষ্কার কপি সাধারণত সব আবেদনেই গ্রহণযোগ্য; প্রতিষ্ঠানের শর্ত মিলিয়ে নিন।
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 📤 Upload passport page image. / পাসপোর্ট পৃষ্ঠার ছবি আপলোড করুন।
-3. 📄 Download PDF and submit. / PDF ডাউনলোড করে জমা দিন।
+**এনআইডি কার্ডের PDF-ও লাগবে?**
+[ID Card to PDF](https://easycvbd.com/tools/id-card-to-pdf.php) দিয়ে দুই পাশ এক পেজে করুন।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## 🔑 Keywords / কিওয়ার্ড
-
-`passport to pdf` · `passport scan pdf bangladesh` · `পাসপোর্ট টু PDF` · `পাসপোর্ট PDF` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Privacy? | গোপনীয়তা? | 🔒 Only your own passport; never share publicly. / শুধু নিজের পাসপোর্ট; প্রকাশ্যে শেয়ার নয়। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — পাসপোর্ট PDF, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
